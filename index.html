@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>あなたは本当に、人生を変えたいか? | 選抜審査</title>
+<meta name="description" content="本気で人生を変えたい人だけへ。審査を通過した人だけが、20代でゼロから年商20億を築いた現役経営者と、無料で1対1で話せる。">
+<style>
+  :root{
+    --ink:#17110A; --bg:#EFEBE3; --surface:#ffffff; --surface-1:#F6F2EA;
+    --text:#2A2620; --text-sec:#6B655C; --text-muted:#9A938A; --border:#E3DCD0; --border-strong:#CFC6B6;
+    --accent:#534AB7; --accent-bg:#EEEDFE; --accent-border:#CECBF6;
+    --gold:#A8842F; --gold-soft:#C4A356; --gold-bg:#F6EDD6; --gold-border:#E6D5A8;
+    --line:#06C755;
+    --r:14px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI",Meiryo,sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:600px; margin:0 auto; padding:1.5rem 1.1rem 3rem;}
+  h1,h2{font-weight:600; color:var(--text); margin:0; letter-spacing:.01em;}
+  /* 日本語が変な位置で折り返さないように：文節の塊を優先的に保たせる */
+  h1,h2,.no-orphan{word-break:keep-all; overflow-wrap:break-word; line-break:strict;}
+  /* 絶対に途中で割れてほしくない語の塊 */
+  .keep{white-space:nowrap;}
+  /* 画面幅を超える要素が出ないようにする保険 */
+  body *{max-width:100%;}
+  .wrap{overflow-x:hidden;}
+  /* スマホ幅でだけ意図的に改行する（PCでは無効化して自然な1行に） */
+  br.sp{display:none;}
+  @media (max-width:480px){ br.sp{display:inline;} }
+  button{font-family:inherit;}
+  .btn-primary{background:var(--ink); color:#F6F2EA; border:none; border-radius:999px; cursor:pointer; font-weight:600; letter-spacing:.02em; transition:opacity .15s,transform .1s;}
+  .btn-primary:hover{opacity:.9;}
+  .btn-primary:active{transform:scale(.985);}
+  .btn-line{background:var(--line); color:#fff; border:none; border-radius:999px; cursor:pointer; font-weight:600; display:inline-flex; align-items:center; justify-content:center; gap:9px; text-decoration:none; transition:opacity .15s,transform .1s;}
+  .btn-line:hover{opacity:.92;}
+  .btn-line:active{transform:scale(.985);}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}
+  .ic{display:inline-block; vertical-align:middle; flex-shrink:0;}
+  .opt{
+    text-align:left; padding:15px 17px; font-size:15px; background:var(--surface);
+    border:1px solid var(--border); border-radius:12px; cursor:pointer; line-height:1.55;
+    color:var(--text); transition:background .15s,border-color .15s,transform .08s; width:100%;
+  }
+  .opt:hover{background:var(--accent-bg); border-color:var(--accent-border);}
+  .opt:active{transform:scale(.992);}
+  .merit{display:flex; gap:13px; align-items:flex-start; text-align:left; padding:14px 0;}
+  .merit + .merit{border-top:1px solid rgba(255,255,255,.1);}
+  .merit p{margin:0; font-size:14px; line-height:1.7; color:rgba(255,255,255,.88); word-break:keep-all; overflow-wrap:break-word;}
+  footer{max-width:600px; margin:0 auto; padding:1rem 1.1rem 2.5rem; color:var(--text-muted); font-size:11.5px; line-height:1.7; text-align:center;}
+  @keyframes fillbar{from{width:0;}}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  @keyframes pop{0%{transform:scale(.7);opacity:0;}60%{transform:scale(1.06);}100%{transform:scale(1);opacity:1;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h2 class="sr-only">あなたは本当に、人生を変えたいか? 本気度審査</h2>
+
+  <section id="hero" style="text-align:center;">
+    <!-- 掴み -->
+    <div style="padding:3.4rem 1.35rem 1rem;">
+      <h1 style="font-size:clamp(25px,7.2vw,31px); line-height:1.7; margin-bottom:1.8rem;" class="no-orphan">あなたは本当に、<br>人生を変えたいか?</h1>
+      <p style="color:var(--text-sec); margin:0; line-height:2.4; font-size:16px;" class="no-orphan">変わりたい。<br><br>なのに、何も変わらない。<br><br><br>去年と同じ場所に、<br>まだ立っている。<br><br><br>その理由を、<br>これから話す。</p>
+    </div>
+
+    <!-- 論理1：近道は真似 -->
+    <div style="padding:3rem 1.35rem;">
+      <p style="margin:0 0 2rem; line-height:1.9; color:var(--text); font-size:18px; font-weight:600;">成功への、<br>一番の近道。</p>
+      <p style="margin:0; line-height:2.5; color:var(--text); font-size:15.5px;">それは、<br>すでに成功している人間を、<br>間近で見て、<br>真似ること。<br><br><br>人は、<br>見たものにしか、<br>なれない。<br><br><br>努力の方向も、<br><br>判断の基準も、<br><br>諦めどきの感覚も。<br><br><br>すべては、<br>「誰を間近で見てきたか」<br>で決まってしまう。<br><br><br>何年も独学で<br>遠回りするより、<br><br>答えを知っている人間の<br>隣に立つ方が、<br><br>圧倒的に、速い。<br><br><br>これは、<br>ずっと変わらない、<br>事実だ。</p>
+    </div>
+
+    <!-- 論理2：でも身近にいない。なぜなら -->
+    <div style="padding:0 1.35rem 3rem;">
+      <p style="margin:0 0 2rem; line-height:1.9; color:var(--text); font-size:18px; font-weight:600;" class="no-orphan">だが、あなたの周りに、<br>その成功者はいない。</p>
+      <p style="margin:0; line-height:2.5; color:var(--text); font-size:15.5px;">なぜか。<br><br><br>残酷だが、<br>答えは一つ。<br><br><br>今のあなたのレベルが、<br>まだそこに、<br>届いていないからだ。<br><br><br>人は、<br>自分と同じレベルの人間と<br>しか繋がれない。<br><br><br>類は、<br>友を呼ぶ。<br><br><br>成功者の周りには、<br>成功者が集まる。<br><br>そうでない場所には、<br>そうでない人間が集まる。<br><br><br>つまり、<br>今あなたがいる場所こそが、<br><br>今のあなたの実力、<br>そのものだ。<br><br><br>そして成功者は、<br><br>自分より下の人間に、<br>わざわざ時間を使わない。<br><br><br>だから。<br><br><br>独りでいる限り、<br><br>この天井は、<br>永遠に抜けられない。</p>
+    </div>
+
+    <!-- 転換 -->
+    <div style="padding:0 1.35rem 3rem;">
+      <p style="margin:0 0 2rem; line-height:1.9; color:var(--gold); font-size:19px; font-weight:600;" class="no-orphan">だが、<br>今このページを<br>読んでいるあなたは、<br>違う。</p>
+      <p style="margin:0; line-height:2.5; color:var(--text); font-size:15.5px;">大多数の人間は、<br><br>こういう機会の存在すら<br>知らないまま終わる。<br><br><br>でもあなたは、<br>ここまでたどり着いた。<br><br><br>それは、<br>偶然じゃない。<br><br><br>あなたはもう、<br><br>成功者と話せる距離まで、<br>近づいている。<br><br><br>あとは、<br>その手を伸ばすかどうか。<br><br><br>ただ、<br>それだけだ。</p>
+    </div>
+
+    <!-- 誘い -->
+    <div style="padding:1rem 1.35rem 1rem;">
+      <h2 style="font-size:clamp(21px,6.2vw,25px); line-height:1.8; margin-bottom:1.6rem;" class="no-orphan">ただし、<br>誰でもは通さない。</h2>
+      <p style="color:var(--text-sec); margin:0 0 2.2rem; line-height:2.4; font-size:15px;">本物の時間を、<br><br>「ちょっと興味があるだけ」の<br>人間には渡せない。<br><br><br>本気で今を抜ける気がある<br>人間だけ、<br>この先へ。<br><br><br>その覚悟を、<br><strong style="color:var(--text); font-weight:600;">60秒で審査する</strong>。</p>
+    </div>
+
+    <!-- クロージング：語りかけ -->
+    <div style="padding:2.6rem 1.35rem 1rem;">
+      <p style="margin:0 0 2.4rem; line-height:2.5; color:var(--text); font-size:15.5px;">最後に。<br><br><br>これを嘘だと思って、<br>行動しない人。<br><br>そういう人は、<br>変わりたいと願っても、<br><br>結局、今の場所に<br>とどまり続ける。<br><br><br>1年後も、<br>3年後も、<br>今と同じまま。<br><br><br>でも、<br><br>本当に変わりたいと<br>思っている人にとっては、<br><br>これ以上ない、<br>チャンスのはずだ。</p>
+
+      <p style="margin:0 0 2.4rem; line-height:2.5; color:var(--text); font-size:15.5px;">ただ、正直に言う。<br><br><br>私も、<br>簡単に時間を<br>割けるわけじゃない。<br><br><br>だからこそ、<br><br>あなたが本気で<br>変わろうとしているのか。<br><br>その覚悟を、<br>いくつかの質問で<br>審査させてほしい。</p>
+
+      <p style="margin:0 0 2.4rem; line-height:2.5; color:var(--text); font-size:15.5px;">審査を通って、<br>無料カウンセリングまで<br>辿り着いた人には、<br><br><br>もちろん顔を出して、<br>私のことも、<br>全部話す。<br><br><br>そこは、<br>どうか安心してほしい。</p>
+
+      <p style="margin:0; line-height:2.5; color:var(--gold); font-size:16px; font-weight:600;">今、魂を<br>ひしひしと燃やしている<br>あなたと話せることを、<br><br>心から、<br>楽しみにしている。<br><br><br>では。</p>
+    </div>
+
+    <!-- 橋渡し -->
+    <div style="text-align:center; padding:2.6rem 1.35rem 1.6rem;">
+      <p style="margin:0; color:var(--text-muted); font-size:13px; letter-spacing:.05em; line-height:2;">手を伸ばした先に、<br>この人物がいる。</p>
+    </div>
+
+    <!-- 経営者ブロック -->
+    <div style="background:var(--ink); border-radius:16px; padding:2.4rem 1.6rem; margin:0 0 1.4rem; text-align:center;">
+      <div style="display:inline-block; background:rgba(196,163,86,.18); color:var(--gold-soft); font-size:11.5px; padding:5px 14px; border-radius:999px; margin-bottom:1.4rem; font-weight:600; letter-spacing:.04em;">あなたが真似るべき、本物</div>
+      <h2 style="font-size:clamp(19px,5.6vw,22px); line-height:1.8; color:#fff; font-weight:600; margin-bottom:1.1rem;" class="no-orphan"><span class="keep">20代でゼロから</span><br><span class="keep">年商20億</span>。<br><br>その現役経営者と、<br><span class="keep">1対1で話す</span>。</h2>
+      <p style="color:var(--gold-soft); font-size:14px; margin:0 0 1.8rem; line-height:2.2;">何を考え、<br>どこで動いたのか。<br><br>真似るべき本物を、<br>間近で見られる。</p>
+      <div style="background:rgba(255,255,255,.05); border-radius:12px; padding:.35rem 1.3rem; text-align:left;">
+        <div class="merit">
+          <svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C4A356" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-top:1px;"><circle cx="10" cy="10" r="6"/><path d="M21 21l-4.5-4.5"/></svg>
+          <p>あなたの数字が止まっている<strong style="color:#fff;">本当の一点</strong>を、5分で見抜かれる。</p>
+        </div>
+        <div class="merit">
+          <svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C4A356" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-top:1px;"><path d="M3 17l5-5-2-2 7-7M9 5h5v5"/><circle cx="18" cy="18" r="3"/></svg>
+          <p>「時間を売る」働き方から抜けた<strong style="color:#fff;">具体的な順番</strong>を、そのまま盗める。</p>
+        </div>
+        <div class="merit">
+          <svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C4A356" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-top:1px;"><path d="M3 19a9 9 0 0 1 9 0 9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0 9 9 0 0 1 9 0"/><path d="M3 6v13M21 6v13M12 6v13"/><path d="M2 5l4 -2"/></svg>
+          <p>本にもセミナーにも出てこない、<strong style="color:#fff;">失敗も含めた本音</strong>。</p>
+        </div>
+        <div class="merit">
+          <svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C4A356" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-top:1px;"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a2.5 2 0 0 0-2.5-1.5c-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2a2.5 2 0 0 1-2.5-1.5M12 6v1.5M12 16.5V18"/></svg>
+          <p>普通なら払っても会えない時間が、通過者だけ<strong style="color:#fff;">無料</strong>。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 審査後の流れ（囲い） -->
+    <div style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:2rem 1.5rem; margin:0 0 2rem;">
+      <p style="margin:0 0 1.8rem; line-height:1.9; color:var(--text); font-size:16px; font-weight:600; text-align:center;">審査を受けた、その後は。</p>
+      <div style="text-align:left;">
+        <div style="display:flex; gap:14px; align-items:flex-start; padding:.9rem 0;">
+          <div style="flex-shrink:0; width:30px; height:30px; border-radius:50%; background:var(--gold-bg); color:var(--gold); font-size:14px; font-weight:600; display:flex; align-items:center; justify-content:center; border:1px solid var(--gold-border);">1</div>
+          <div>
+            <p style="margin:0 0 .3rem; font-size:15.5px; font-weight:600; color:var(--text);">60秒の審査に答える</p>
+            <p style="margin:0; font-size:14px; line-height:1.85; color:var(--text-sec);">いくつかの質問に答えるだけ。その場で結果が出ます。</p>
+          </div>
+        </div>
+        <div style="display:flex; gap:14px; align-items:flex-start; padding:.9rem 0; border-top:1px solid var(--border);">
+          <div style="flex-shrink:0; width:30px; height:30px; border-radius:50%; background:var(--gold-bg); color:var(--gold); font-size:14px; font-weight:600; display:flex; align-items:center; justify-content:center; border:1px solid var(--gold-border);">2</div>
+          <div>
+            <p style="margin:0 0 .3rem; font-size:15.5px; font-weight:600; color:var(--text);">通過したらLINEを追加</p>
+            <p style="margin:0; font-size:14px; line-height:1.85; color:var(--text-sec);">審査を通過した人にだけ、LINEの友だち追加をご案内します。</p>
+          </div>
+        </div>
+        <div style="display:flex; gap:14px; align-items:flex-start; padding:.9rem 0; border-top:1px solid var(--border);">
+          <div style="flex-shrink:0; width:30px; height:30px; border-radius:50%; background:var(--gold-bg); color:var(--gold); font-size:14px; font-weight:600; display:flex; align-items:center; justify-content:center; border:1px solid var(--gold-border);">3</div>
+          <div>
+            <p style="margin:0 0 .3rem; font-size:15.5px; font-weight:600; color:var(--text);">無料カウンセリングへ</p>
+            <p style="margin:0; font-size:14px; line-height:1.85; color:var(--text-sec);">日程を調整し、私と1対1で。顔を出して、私のことも全部お話しします。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 審査ボタン -->
+    <div style="padding:.5rem 1.35rem 1rem; text-align:center;">
+      <button class="start-btn btn-primary" style="padding:16px 48px; font-size:17px;">審査を受ける</button>
+      <p style="color:var(--text-muted); font-size:12px; margin:1.4rem 0 0;">登録不要・その場で結果が出る</p>
+    </div>
+  </section>
+
+  <section id="quiz" style="display:none;">
+    <div style="margin:1.6rem 0 1.1rem;">
+      <div style="display:flex; justify-content:space-between; font-size:13px; color:var(--text-muted); margin-bottom:9px;">
+        <span id="q-counter">設問 1 / 6</span><span id="q-pct">17%</span>
+      </div>
+      <div style="height:6px; background:var(--surface); border:1px solid var(--border); border-radius:999px; overflow:hidden;">
+        <div id="progress-bar" style="height:100%; width:17%; background:var(--ink); border-radius:999px; transition:width .35s ease;"></div>
+      </div>
+    </div>
+    <div style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.9rem 1.6rem;">
+      <h2 id="q-text" style="font-size:19px; line-height:1.55; font-weight:600; margin-bottom:1.5rem;"></h2>
+      <div id="q-options" style="display:flex; flex-direction:column; gap:10px;"></div>
+    </div>
+  </section>
+
+  <section id="judging" style="display:none; text-align:center; padding:4.5rem 1rem;">
+    <svg class="ic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--text-sec)" stroke-width="2" stroke-linecap="round" style="animation:spin 1s linear infinite; margin-bottom:1.4rem;"><path d="M12 3a9 9 0 1 0 9 9" /></svg>
+    <p id="judging-text" style="color:var(--text-sec); font-size:16px; margin:0; letter-spacing:.02em;">回答を審査しています…</p>
+  </section>
+
+  <section id="result" style="display:none;"></section>
+</div>
+
+<footer>
+  <p>※ 本審査は自己理解と選考を目的としたものであり、特定の成果や収入を保証するものではありません。結果には個人差があります。</p>
+  <p>© <span id="year"></span> Your Coaching</p>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ====== ここを書き換えてください ====== */
+  var LINE_URL = "https://lin.ee/your-line-id";   /* LINE友だち追加URL */
+  var PASS_SCORE = 11;                              /* 合格ライン（満点18点） */
+  /* ===================================== */
+
+  var SVG = {
+    line:'<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.4 10.2c0-3.4-3.4-6.1-7.5-6.1S4.3 6.8 4.3 10.2c0 3 2.7 5.5 6.3 6 .2 0 .5.1.6.3.1.2.1.4 0 .6l-.1.8c0 .2-.2.9.8.5s5-2.9 6.8-5h0c1.2-1.3 1.8-2.7 1.8-4.2z"/></svg>',
+    check:'<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#A8842F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 1.8 3-.2 1 2.8 2.6 1.5-.6 2.9 1.6 2.5-2 2.2.2 3-2.8.9-1.3 2.7-2.9-.7L12 22l-2.5-1.4-2.9.7-1.3-2.7-2.8-.9.2-3-2-2.2 1.6-2.5-.6-2.9L4.6 6.4l1-2.8 3 .2z"/><path d="M9 12l2 2 4-4.5"/></svg>',
+    hourglass:'<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9A938A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12M6 20h12M8 4c0 4 8 6 8 10M16 4c0 4-8 6-8 10M8 20c0-3 8-4 8-6M16 20c0-3-8-4-8-6"/></svg>'
+  };
+
+  var questions = [
+    { q:"今のあなたの人生に、点数をつけるなら?", opts:[
+      {t:"このままでは絶対に終われない。変えたくて仕方ない", score:3},
+      {t:"不満が大きい。本気で変えたいと思っている", score:2},
+      {t:"まあまあ。もっと良くなればいいな、くらい", score:1},
+      {t:"特に不満はない。なんとなく見ている", score:0} ]},
+    { q:"「何を変えたいか」と聞かれたら?", opts:[
+      {t:"明確にある。ただ、やり方が分からないだけ", score:3},
+      {t:"漠然とだが、変えたい方向は感じている", score:2},
+      {t:"正直、何を変えればいいか分からない", score:1},
+      {t:"考えたことがない", score:0} ]},
+    { q:"これまで「変わろう」として、うまくいかなかった経験は?", opts:[
+      {t:"何度も挑戦して、何度も挫折した。もう本気だ", score:3},
+      {t:"何度かある。今度こそと思っている", score:2},
+      {t:"少しだけ。本格的にはまだ", score:1},
+      {t:"ほとんどない。これから", score:0} ]},
+    { q:"もし「環境」と「導いてくれる人」が手に入ったら?", opts:[
+      {t:"何を犠牲にしてでも、全力でやり切る", score:3},
+      {t:"かなり本気で取り組むと思う", score:2},
+      {t:"状況を見ながら、できる範囲で", score:1},
+      {t:"そう言われても、たぶん動けない", score:0} ]},
+    { q:"変わるために、今あなたが差し出せるものは?", opts:[
+      {t:"時間もお金も覚悟も、必要なら全部出す", score:3},
+      {t:"必要なら、ある程度は投資する", score:2},
+      {t:"あまり負担はかけたくない", score:1},
+      {t:"できれば、何も差し出さずに変わりたい", score:0} ]},
+    { q:"最後に。もし審査を通過したら、あなたは本当に行動する?", opts:[
+      {t:"断言する。必ず動くし、人生を変えてみせる", score:3},
+      {t:"はい。本気で動くつもりだ", score:2},
+      {t:"たぶん。やってみないと分からない", score:1},
+      {t:"正直、自信はない", score:0} ]}
+  ];
+
+  var current=0, total=0;
+  var MAX = questions.length*3;
+  var hero=document.getElementById('hero');
+  var quiz=document.getElementById('quiz');
+  var judging=document.getElementById('judging');
+  var resultEl=document.getElementById('result');
+
+  document.querySelectorAll('.start-btn').forEach(function(btn){
+    btn.onclick=function(){
+      hero.style.display='none'; quiz.style.display='block'; render();
+      window.scrollTo({top:0,behavior:'smooth'});
+    };
+  });
+
+  function render(){
+    var item=questions[current];
+    document.getElementById('q-counter').textContent='設問 '+(current+1)+' / '+questions.length;
+    var pct=Math.round(((current+1)/questions.length)*100);
+    document.getElementById('q-pct').textContent=pct+'%';
+    document.getElementById('progress-bar').style.width=pct+'%';
+    document.getElementById('q-text').textContent=item.q;
+    var box=document.getElementById('q-options'); box.innerHTML='';
+    item.opts.forEach(function(o){
+      var b=document.createElement('button');
+      b.className='opt'; b.textContent=o.t;
+      b.onclick=function(){
+        total+=o.score; current++;
+        if(current<questions.length) render(); else runJudging();
+      };
+      box.appendChild(b);
+    });
+  }
+
+  function runJudging(){
+    quiz.style.display='none';
+    judging.style.display='block';
+    window.scrollTo({top:0,behavior:'smooth'});
+    var msgs=['回答を審査しています…','本気度を採点しています…','まもなく結果が出ます…'];
+    var i=0; var el=document.getElementById('judging-text');
+    var iv=setInterval(function(){ i++; if(i<msgs.length) el.textContent=msgs[i]; },800);
+    setTimeout(function(){ clearInterval(iv); judging.style.display='none'; showResult(); },2400);
+  }
+
+  function rankOf(pct){
+    if(pct>=90) return 'S';
+    if(pct>=75) return 'A';
+    if(pct>=Math.round(PASS_SCORE/MAX*100)) return 'B';
+    if(pct>=40) return 'C';
+    return 'D';
+  }
+
+  function showResult(){
+    var passed = total>=PASS_SCORE;
+    var pct = Math.round(total/MAX*100);
+    var rank = rankOf(pct);
+
+    var scoreCard =
+      '<div style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.6rem 1.5rem; margin-bottom:1.5rem;">'+
+        '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">'+
+          '<span style="font-size:13px; color:var(--text-muted);">本気度スコア</span>'+
+          '<span style="display:inline-flex; align-items:center; gap:6px; font-size:12px; color:var(--text-muted);">判定ランク <strong style="font-size:20px; font-weight:600; color:'+(passed?'var(--gold)':'var(--text-sec)')+';">'+rank+'</strong></span>'+
+        '</div>'+
+        '<div style="display:flex; align-items:baseline; gap:6px; margin-bottom:14px;">'+
+          '<span style="font-size:40px; font-weight:600; line-height:1; color:'+(passed?'var(--gold)':'var(--text)')+';">'+total+'</span>'+
+          '<span style="font-size:16px; color:var(--text-muted);">/ '+MAX+' 点</span>'+
+        '</div>'+
+        '<div style="height:10px; background:var(--surface-1); border:1px solid var(--border); border-radius:999px; overflow:hidden;">'+
+          '<div style="height:100%; width:'+pct+'%; background:'+(passed?'linear-gradient(90deg,var(--gold-soft),var(--gold))':'var(--border-strong)')+'; border-radius:999px; animation:fillbar 1s ease-out;"></div>'+
+        '</div>'+
+        '<div style="display:flex; justify-content:space-between; margin-top:7px; font-size:11px; color:var(--text-muted);">'+
+          '<span>合格ライン '+PASS_SCORE+'点</span><span>'+pct+'%</span>'+
+        '</div>'+
+      '</div>';
+
+    var body;
+    if(passed){
+      body=
+        '<div style="text-align:center; padding:2.5rem 0 .5rem;">'+
+          '<div style="display:inline-flex; align-items:center; justify-content:center; width:92px; height:92px; border-radius:50%; background:var(--gold-bg); border:1px solid var(--gold-border); margin-bottom:1.3rem; animation:pop .5s ease-out;">'+SVG.check+'</div>'+
+          '<div style="display:inline-block; background:var(--gold); color:#1a1206; font-size:13px; font-weight:600; padding:6px 20px; border-radius:999px; margin-bottom:16px; letter-spacing:.08em;">審査通過</div>'+
+          '<h1 style="font-size:clamp(23px,6.8vw,28px); line-height:1.4; margin-bottom:1.3rem;" class="no-orphan">あなたは「本物」だ。</h1>'+
+        '</div>'+
+        scoreCard+
+        '<div style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.8rem 1.5rem; margin-bottom:1.5rem;">'+
+          '<p style="margin:0 0 1rem; line-height:1.95; color:var(--text);">あなたの回答からは、本気で人生を変えようとする意志が、はっきりと伝わってきました。「何を変えればいいか分からない」——それは弱さではありません。本気の人ほど、独りでは答えにたどり着けないのです。</p>'+
+          '<p style="margin:0; line-height:1.95; color:var(--text);">あなたに必要なのは、すでに人生を変えた人間が、隣で見せてくれる「景色」です。</p>'+
+        '</div>'+
+        '<div style="background:var(--ink); border-radius:16px; padding:2.1rem 1.5rem; text-align:center;">'+
+          '<div style="display:inline-block; background:rgba(196,163,86,.18); color:var(--gold-soft); font-size:12px; font-weight:600; padding:5px 15px; border-radius:999px; margin-bottom:1.1rem; letter-spacing:.04em;">通過者だけの権利</div>'+
+          '<h2 style="font-size:clamp(18px,5.4vw,21px); line-height:1.6; color:#fff; font-weight:600; margin-bottom:.9rem;" class="no-orphan"><span class="keep">20代でゼロから</span><span class="keep">年商20億</span>。<br><span class="keep">その現役経営者</span>と、<span class="keep">無料で1対1</span>。</h2>'+
+          '<p style="color:rgba(255,255,255,.8); line-height:1.9; margin:0 0 1.6rem;">あなたが今、何を変えるべきか。その一点を、本人と一緒に見つけます。まずはLINEで友だち追加を。面談の日程をご案内します。</p>'+
+          '<a id="cta-btn" class="btn-line" href="#" style="padding:16px 32px; font-size:16px;">'+SVG.line+'LINEで無料面談を申し込む</a>'+
+          '<p style="color:rgba(255,255,255,.45); font-size:12px; margin:1.1rem 0 0;">※枠には限りがあります。冷やかしはご遠慮ください</p>'+
+        '</div>';
+    } else {
+      body=
+        '<div style="text-align:center; padding:2.5rem 0 .5rem;">'+
+          '<div style="display:inline-flex; align-items:center; justify-content:center; width:92px; height:92px; border-radius:50%; background:var(--surface-1); border:1px solid var(--border); margin-bottom:1.3rem;">'+SVG.hourglass+'</div>'+
+          '<div style="display:inline-block; background:var(--surface-1); color:var(--text-sec); font-size:13px; padding:6px 20px; border-radius:999px; margin-bottom:16px; border:1px solid var(--border);">今回は見送り</div>'+
+          '<h1 style="font-size:clamp(21px,6.2vw,25px); line-height:1.5; margin-bottom:1.3rem;" class="no-orphan">惜しくも、<br>審査基準には<br class="sp">届きませんでした。</h1>'+
+        '</div>'+
+        scoreCard+
+        '<div style="background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.8rem 1.5rem; margin-bottom:1.5rem;">'+
+          '<p style="margin:0 0 1rem; line-height:1.95; color:var(--text);">「変わりたい」という気持ちはあっても、まだどこかで現状に折り合いをつけている部分が見えました。それは悪いことではありません。本気は、無理に出すものではないからです。</p>'+
+          '<p style="margin:0; line-height:1.95; color:var(--text-sec);">でも、もし本当に「このままでは終われない」と心から思えたなら——その時、もう一度審査を受けてください。覚悟が本物になったあなたを、扉の向こうで待っています。</p>'+
+        '</div>'+
+        '<div style="background:var(--surface-1); border:1px solid var(--border); border-radius:16px; padding:1.5rem; text-align:center;">'+
+          '<p style="margin:0; color:var(--text-sec); line-height:1.8; font-size:15px;">本気になれたと思ったら、もう一度。</p>'+
+        '</div>';
+    }
+
+    resultEl.innerHTML = body +
+      '<div style="text-align:center; margin-top:1.3rem;">'+
+        '<button id="retry-btn" style="background:transparent; color:var(--text-muted); border:none; padding:8px 16px; font-size:14px; cursor:pointer; text-decoration:underline;">もう一度審査を受ける</button>'+
+      '</div>';
+
+    resultEl.style.display='block';
+    window.scrollTo({top:0,behavior:'smooth'});
+    var ctaBtn=document.getElementById('cta-btn');
+    if(ctaBtn){ ctaBtn.href=LINE_URL; ctaBtn.setAttribute('target','_blank'); ctaBtn.setAttribute('rel','noopener'); }
+    document.getElementById('retry-btn').onclick=resetAll;
+  }
+
+  function resetAll(){
+    current=0; total=0;
+    resultEl.style.display='none'; quiz.style.display='block';
+    render(); window.scrollTo({top:0,behavior:'smooth'});
+  }
+})();
+</script>
+</body>
+</html>
